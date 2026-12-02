@@ -340,6 +340,82 @@ Description: Linux kernel headers for 6.18.66-zen1-soplos-lts-zen-v4 on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-7.3.7-soplos-bore-ntsync-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 60552
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.7-soplos-bore-ntsync-v1_1_amd64.deb
+Size: 10193676
+SHA256: cf1b8212de6e2621037fe51fb48b0d073cb3fe5a1d8d98f17cd8dfdb2c841bf6
+SHA1: d32b9efbbdc2b8089f94aaffec527a56c872abf8
+MD5sum: e0d432c52a39b177394d393733113ad2
+Description: Linux kernel headers for 7.3.7-soplos-bore-ntsync-v1 on amd64
+ This package provides kernel header files for 7.3.7-soplos-bore-ntsync-v1 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-7.3.7-soplos-rt-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 60466
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.7-soplos-rt-v1_1_amd64.deb
+Size: 10188008
+SHA256: 8b6aef2f7dbde1e507b5fcd15d04609d1786f5f28e7bea3bb3ada05c8de45ab3
+SHA1: c1b3c78baac92402cdd873fbddc3d6a2ae4293d9
+MD5sum: faf34cacca21214b18e17ba9b71392f6
+Description: Linux kernel headers for 7.3.7-soplos-rt-v1 on amd64
+ This package provides kernel header files for 7.3.7-soplos-rt-v1 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-7.3.7-soplos-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 60475
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.7-soplos-v1_1_amd64.deb
+Size: 10188376
+SHA256: 5490f87e06439903107739acbd187e1fd4a7489a630088711c2bfb3f531fc0d2
+SHA1: 6af1c2a0875424c0c41c827bc5a14971adaac43d
+MD5sum: e43a9a64822e2a3e6a2de8f3693c7149
+Description: Linux kernel headers for 7.3.7-soplos-v1 on amd64
+ This package provides kernel header files for 7.3.7-soplos-v1 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-7.3.7-zen1-soplos-zen-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 60738
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.7-zen1-soplos-zen-v1_1_amd64.deb
+Size: 10191172
+SHA256: f404c2c7db8b97473cc9fdd9b3d17c71e76ace802e7ad3fb5f28c87b5631e717
+SHA1: da0e675dd35b7ef6dc442390e23c0f33a41e657a
+MD5sum: 33ec613a945c1ccc9f578c84e66c099e
+Description: Linux kernel headers for 7.3.7-zen1-soplos-zen-v1 on amd64
+ This package provides kernel header files for 7.3.7-zen1-soplos-zen-v1 on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-image-6.18.66-soplos-lts-bore-ntsync-v1
 Source: linux-upstream
 Version: 1
@@ -664,6 +740,95 @@ Description: Linux kernel, version 6.18.66-zen1-soplos-lts-zen-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.66-zen1-soplos-lts-zen-v4.
 
+Package: linux-image-7.3.7-soplos-bore-ntsync-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 111414
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.7-soplos-bore-ntsync-v1_1_amd64.deb
+Size: 97170432
+SHA256: b29f41a7d0ae39a73d991fee5b5ed8b7260f9bc30accafeba13cc1344ec8595e
+SHA1: 226c0f554ac0a0928de49e0e8ab45544a61ec050
+MD5sum: 37b29c18a3434ed6001ea303ba98c6bb
+Description: Linux kernel, version 7.3.7-soplos-bore-ntsync-v1
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.7-soplos-bore-ntsync-v1.
+
+Package: linux-image-7.3.7-soplos-rt-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 109196
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.7-soplos-rt-v1_1_amd64.deb
+Size: 95187820
+SHA256: 8ed08368162ed4606863e25b90636450c462df20d6612bb4fadcb837bc141e4d
+SHA1: 2f53dbae4d5ac505cdad7f0122b6ae222e5a0a79
+MD5sum: 0489b6e44831c73df7e5397b7ced8c6b
+Description: Linux kernel, version 7.3.7-soplos-rt-v1
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.7-soplos-rt-v1.
+
+Package: linux-image-7.3.7-soplos-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 109498
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.7-soplos-v1_1_amd64.deb
+Size: 95432736
+SHA256: 6cb7118b158d56ba19385e194ae34a2b080768ea1778e92d577060b358fbec59
+SHA1: 8513e7e79cd71c1bee5309b000ac9c33c7e01c15
+MD5sum: 6c4f72654fefdf87181e73385310882a
+Description: Linux kernel, version 7.3.7-soplos-v1
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.7-soplos-v1.
+
+Package: linux-image-7.3.7-zen1-soplos-zen-v1
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: soplos <soplos@soplos-vmware201>
+Installed-Size: 109314
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.7-zen1-soplos-zen-v1_1_amd64.deb
+Size: 95339676
+SHA256: 2c7b11e8cc98e68fbe7419209656e23f7b584840302cb6ab3c125db8649ea9b3
+SHA1: d66f01f74b488037d595c0cf1758bdb9a3e643da
+MD5sum: 2bbc59bb79b4a321c006cf002a2a1669
+Description: Linux kernel, version 7.3.7-zen1-soplos-zen-v1
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.7-zen1-soplos-zen-v1.
+
+Package: linux-soplos-bore-ntsync-v1
+Version: 7.3.7
+Architecture: amd64
+Maintainer: Soplos Linux Team <info@soplos.org>
+Depends: linux-image-7.3.7-soplos-bore-ntsync-v1, linux-headers-7.3.7-soplos-bore-ntsync-v1
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-soplos-bore-ntsync-v1/linux-soplos-bore-ntsync-v1_7.3.7_amd64.deb
+Size: 832
+SHA256: 9f8d3583a96dfd64539ae8cc83bc86386d439489800663c25dd49019fecdce92
+SHA1: fba506f084a5c2d6143edd844c8f77b9f1cc1f67
+MD5sum: 13464d29212fbdeef90050ce4e04c421
+Description: Soplos Bore Ntsync V1 kernel
+ Installs the 7.3.7-soplos-bore-ntsync-v1 kernel and its headers.
+ When a new version is released, upgrading this package will
+ automatically pull in the new kernel.
+
 Package: linux-soplos-lts-bore-ntsync-v1
 Version: 6.18.66
 Architecture: amd64
@@ -967,6 +1132,57 @@ SHA1: 1624877d15417b5d614a91badae5700c3905321a
 MD5sum: 41bbb15ec30d43ddb7e055c087d5cb58
 Description: Soplos Lts Zen V4 kernel
  Installs the 6.18.66-zen1-soplos-lts-zen-v4 kernel and its headers.
+ When a new version is released, upgrading this package will
+ automatically pull in the new kernel.
+
+Package: linux-soplos-rt-v1
+Version: 7.3.7
+Architecture: amd64
+Maintainer: Soplos Linux Team <info@soplos.org>
+Depends: linux-image-7.3.7-soplos-rt-v1, linux-headers-7.3.7-soplos-rt-v1
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-soplos-rt-v1/linux-soplos-rt-v1_7.3.7_amd64.deb
+Size: 820
+SHA256: fa04aff9c94e85f7bb58ce31d4796ab73f71371e11663c78b811e224e082f097
+SHA1: c7e0e75c1a246405e315d8f7a8fc479ad9464fa8
+MD5sum: 10e6fd1f6b6ac20ae6e2e27c4cb609b8
+Description: Soplos RT V1 kernel
+ Installs the 7.3.7-soplos-rt-v1 kernel and its headers.
+ When a new version is released, upgrading this package will
+ automatically pull in the new kernel.
+
+Package: linux-soplos-v1
+Version: 7.3.7
+Architecture: amd64
+Maintainer: Soplos Linux Team <info@soplos.org>
+Depends: linux-image-7.3.7-soplos-v1, linux-headers-7.3.7-soplos-v1
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-soplos-v1/linux-soplos-v1_7.3.7_amd64.deb
+Size: 820
+SHA256: f95a6b3546011cdeb1e80712b48926c496dd49214409e16d653352e9bc133b3d
+SHA1: d5b94bd7b55f9c1706fed8fa7710cacd525fd417
+MD5sum: add2203c329bd9d8f80ade22c480a200
+Description: Soplos Stock V1 kernel
+ Installs the 7.3.7-soplos-v1 kernel and its headers.
+ When a new version is released, upgrading this package will
+ automatically pull in the new kernel.
+
+Package: linux-soplos-zen-v1
+Version: 7.3.7
+Architecture: amd64
+Maintainer: Soplos Linux Team <info@soplos.org>
+Depends: linux-image-7.3.7-zen1-soplos-zen-v1, linux-headers-7.3.7-zen1-soplos-zen-v1
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-soplos-zen-v1/linux-soplos-zen-v1_7.3.7_amd64.deb
+Size: 828
+SHA256: f2ed84e817113d67635e4c434eb0eedd6f0b80387feff0f9a8091a2548ded060
+SHA1: e7b2db54827f5834348417bd32ace8a636e02247
+MD5sum: 6c1448c7df717abf04c8f9b9d723a459
+Description: Soplos ZEN V1 kernel
+ Installs the 7.3.7-zen1-soplos-zen-v1 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
