@@ -435,25 +435,6 @@ Description: Linux kernel headers for 7.3.8-soplos-rt-v2 on amd64
  .
  This is useful for people who need to build external modules
 
-Package: linux-headers-7.3.8-soplos-rt-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 60483
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-7.3.8-soplos-rt-v4_1_amd64.deb
-Size: 10189128
-SHA256: a74af96b3c9096287a6eb3c2e93fb995532533759720db6140f2eabcb5d2f4f8
-SHA1: 0d0448b650bdf123795151c40dd4e2290e5542d7
-MD5sum: e5b0854244c8c40082dd0578ace210bd
-Description: Linux kernel headers for 7.3.8-soplos-rt-v4 on amd64
- This package provides kernel header files for 7.3.8-soplos-rt-v4 on amd64
- .
- This is useful for people who need to build external modules
-
 Package: linux-headers-7.3.8-soplos-v1
 Source: linux-upstream
 Version: 1
@@ -489,25 +470,6 @@ SHA1: 5b299dd5582de7f253de543b220cfbf13c9bf9cb
 MD5sum: d24c43812b96e9e1da01546eed88a1b8
 Description: Linux kernel headers for 7.3.8-soplos-v2 on amd64
  This package provides kernel header files for 7.3.8-soplos-v2 on amd64
- .
- This is useful for people who need to build external modules
-
-Package: linux-headers-7.3.8-soplos-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 60492
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-7.3.8-soplos-v4_1_amd64.deb
-Size: 10189936
-SHA256: 724a398c974069efe05e0dc60c874bb3c538636500b42c7d7128b85904e48950
-SHA1: ab648adf08babe753ca6a420840955cd5cfce6e3
-MD5sum: 994785cae8ad8c590e64af0c12bd4341
-Description: Linux kernel headers for 7.3.8-soplos-v4 on amd64
- This package provides kernel header files for 7.3.8-soplos-v4 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -625,6 +587,25 @@ Description: Linux kernel headers for 7.3.9-soplos-rt-v3 on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-7.3.9-soplos-rt-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: let <let@let-pc>
+Installed-Size: 60489
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.9-soplos-rt-v4_1_amd64.deb
+Size: 10190320
+SHA256: e7d064028cf6132a41910d7004edfabd32186185e7b5e2b0027e938926b00321
+SHA1: 068a47522b4fda8481a8a3248cf9e03e98d8625f
+MD5sum: a744712dfb7c5b9e867eb82fb18e5e25
+Description: Linux kernel headers for 7.3.9-soplos-rt-v4 on amd64
+ This package provides kernel header files for 7.3.9-soplos-rt-v4 on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-7.3.9-soplos-v3
 Source: linux-upstream
 Version: 1
@@ -641,6 +622,25 @@ SHA1: 9bb1d62a4db2b78d6ce63182aeafc5e96af11bf9
 MD5sum: a950a7533b3adec1ccad46424d542a8f
 Description: Linux kernel headers for 7.3.9-soplos-v3 on amd64
  This package provides kernel header files for 7.3.9-soplos-v3 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-7.3.9-soplos-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: let <let@let-pc>
+Installed-Size: 60498
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.9-soplos-v4_1_amd64.deb
+Size: 10190640
+SHA256: 4702c8002ee017860eb6e669ec839eed9726043299131d29bf050dc3bb3d1999
+SHA1: 46c6bdc10cdad96b12496eecb6b3bbd48dd6e3dc
+MD5sum: 76be69033d434e198b8e75e7e7cfaf2a
+Description: Linux kernel headers for 7.3.9-soplos-v4 on amd64
+ This package provides kernel header files for 7.3.9-soplos-v4 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -1096,24 +1096,6 @@ Description: Linux kernel, version 7.3.8-soplos-rt-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.8-soplos-rt-v2.
 
-Package: linux-image-7.3.8-soplos-rt-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 109257
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-7.3.8-soplos-rt-v4_1_amd64.deb
-Size: 95272092
-SHA256: 95a5af45928df7cc2d333344493647a460310e3fd18ddbe1f947088e4d50fc41
-SHA1: 4e54674a7b5fbd184c23a16dc052f67afabe7fb3
-MD5sum: dec1fb8662585d1db0b9a8b6c9509e40
-Description: Linux kernel, version 7.3.8-soplos-rt-v4
- This package contains the Linux kernel, modules and corresponding other
- files, version: 7.3.8-soplos-rt-v4.
-
 Package: linux-image-7.3.8-soplos-v1
 Source: linux-upstream
 Version: 1
@@ -1149,24 +1131,6 @@ MD5sum: 48fe83111c2f974b5d5a060f92985e7d
 Description: Linux kernel, version 7.3.8-soplos-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.8-soplos-v2.
-
-Package: linux-image-7.3.8-soplos-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 109532
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-7.3.8-soplos-v4_1_amd64.deb
-Size: 95488020
-SHA256: e4b82063252f446a28305a04a27e857a021ade0d32a797d8a027e60a8ef4b8b8
-SHA1: fa7aebc80033f811a01f17acbeb041d1c7bbbd44
-MD5sum: 5ee625cfe14747f3b9e9f10291b38ace
-Description: Linux kernel, version 7.3.8-soplos-v4
- This package contains the Linux kernel, modules and corresponding other
- files, version: 7.3.8-soplos-v4.
 
 Package: linux-image-7.3.8-soplos-x3d-v4
 Source: linux-upstream
@@ -1276,6 +1240,24 @@ Description: Linux kernel, version 7.3.9-soplos-rt-v3
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.9-soplos-rt-v3.
 
+Package: linux-image-7.3.9-soplos-rt-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: let <let@let-pc>
+Installed-Size: 109275
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.9-soplos-rt-v4_1_amd64.deb
+Size: 95273720
+SHA256: 7c1cb655822673d21c3f2e1f97d34cc97090c501193c2c8a5979da7450752644
+SHA1: 620c473f0d18030b4bbfa93d560078369dff91a1
+MD5sum: d244f071dadfcf6167566e937de4e4dd
+Description: Linux kernel, version 7.3.9-soplos-rt-v4
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.9-soplos-rt-v4.
+
 Package: linux-image-7.3.9-soplos-v3
 Source: linux-upstream
 Version: 1
@@ -1293,6 +1275,24 @@ MD5sum: 02300167304befab42bae1b9702544cf
 Description: Linux kernel, version 7.3.9-soplos-v3
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.9-soplos-v3.
+
+Package: linux-image-7.3.9-soplos-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: let <let@let-pc>
+Installed-Size: 109584
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.9-soplos-v4_1_amd64.deb
+Size: 95514244
+SHA256: 98388a5ca0d80c6c7b355d2919cc9ced87e968a097df0d0d4987273c557fe6d2
+SHA1: 75037c87a32558e6667226c25efd0bb76c27ca6c
+MD5sum: 5db00c0a3107771bf7b485f34dec1e96
+Description: Linux kernel, version 7.3.9-soplos-v4
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.9-soplos-v4.
 
 Package: linux-image-7.3.9-soplos-x3d-v3
 Source: linux-upstream
@@ -1756,19 +1756,19 @@ Description: Soplos RT V3 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-rt-v4
-Version: 7.3.8
+Version: 7.3.9
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-7.3.8-soplos-rt-v4, linux-headers-7.3.8-soplos-rt-v4
+Depends: linux-image-7.3.9-soplos-rt-v4, linux-headers-7.3.9-soplos-rt-v4
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-rt-v4/linux-soplos-rt-v4_7.3.8_amd64.deb
+Filename: pool/main/l/linux-soplos-rt-v4/linux-soplos-rt-v4_7.3.9_amd64.deb
 Size: 820
-SHA256: aeb97b6808298c7ffbdbed8730d6c5fa5f7e289a0a1a3af2e1c863ecacbebf38
-SHA1: 582d07aa0ac8f463a38cb8e448f40d7da18ddb8a
-MD5sum: 4064748f941b3fb095ccbe132b467a9e
+SHA256: f608a4f775292894394c40d750e8734e30528457fb7506c355016d2aa6475c25
+SHA1: 0ed918ba26be4bcff640006f2ef228fee17bc5ac
+MD5sum: 1866e5b910ead06a1d5c7e33189f5650
 Description: Soplos RT V4 kernel
- Installs the 7.3.8-soplos-rt-v4 kernel and its headers.
+ Installs the 7.3.9-soplos-rt-v4 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
@@ -1824,19 +1824,19 @@ Description: Soplos Stock V3 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-v4
-Version: 7.3.8
+Version: 7.3.9
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-7.3.8-soplos-v4, linux-headers-7.3.8-soplos-v4
+Depends: linux-image-7.3.9-soplos-v4, linux-headers-7.3.9-soplos-v4
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-v4/linux-soplos-v4_7.3.8_amd64.deb
+Filename: pool/main/l/linux-soplos-v4/linux-soplos-v4_7.3.9_amd64.deb
 Size: 820
-SHA256: 08acbedd561bafeaf6622c287b57069230d5ecce0dcb9362adcb9899236a5bd4
-SHA1: ba80f30adba2d2baa8b3ed54fe0392c2049561a3
-MD5sum: 6cbae3215fb904c2e257afeb2559fd88
+SHA256: 3ee66d128595fbd9a1146466af12d184f1b5549c39ae73c74ae9fe902870ce6d
+SHA1: 8bf05ea4a1311d67c293d8eb1bff3c7925e592c3
+MD5sum: ec1ad2564c1841686e64758207b202c1
 Description: Soplos Stock V4 kernel
- Installs the 7.3.8-soplos-v4 kernel and its headers.
+ Installs the 7.3.9-soplos-v4 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
