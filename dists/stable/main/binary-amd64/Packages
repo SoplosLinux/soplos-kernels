@@ -530,6 +530,25 @@ Description: Linux kernel headers for 7.3.10-soplos-x3d-v3 on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-7.3.10-soplos-x3d-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: torke <torke@Portatil>
+Installed-Size: 60508
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-7.3.10-soplos-x3d-v4_1_amd64.deb
+Size: 10194440
+SHA256: 4060910d052964fa05402883a1645d89470b118e38a93a09b191c915fb71cff7
+SHA1: 12bfedca2fdc151f68af07c1c6bd99fc55f1c067
+MD5sum: 81a7bf09604f4ef3e636a717215263c2
+Description: Linux kernel headers for 7.3.10-soplos-x3d-v4 on amd64
+ This package provides kernel header files for 7.3.10-soplos-x3d-v4 on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-7.3.10-zen1-soplos-zen-v1
 Source: linux-upstream
 Version: 1
@@ -641,25 +660,6 @@ SHA1: 46c6bdc10cdad96b12496eecb6b3bbd48dd6e3dc
 MD5sum: 76be69033d434e198b8e75e7e7cfaf2a
 Description: Linux kernel headers for 7.3.9-soplos-v4 on amd64
  This package provides kernel header files for 7.3.9-soplos-v4 on amd64
- .
- This is useful for people who need to build external modules
-
-Package: linux-headers-7.3.9-soplos-x3d-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 60577
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-7.3.9-soplos-x3d-v4_1_amd64.deb
-Size: 10192240
-SHA256: 415f708efdadf6a048d59f4ee915e15b9af9ac6a36d18316077b46b87af3604c
-SHA1: 622ae96328f0f357fd9f3dac4b0b5990a229183e
-MD5sum: 9010f22a2b0278adec630ddfc8e16c61
-Description: Linux kernel headers for 7.3.9-soplos-x3d-v4 on amd64
- This package provides kernel header files for 7.3.9-soplos-x3d-v4 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -1186,6 +1186,24 @@ Description: Linux kernel, version 7.3.10-soplos-x3d-v3
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.10-soplos-x3d-v3.
 
+Package: linux-image-7.3.10-soplos-x3d-v4
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: torke <torke@Portatil>
+Installed-Size: 111562
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-7.3.10-soplos-x3d-v4_1_amd64.deb
+Size: 97297604
+SHA256: 29c24e520ffd7e85ddcb6b37463191c4404d7f399721032bba7b3177ca896285
+SHA1: 0f66180c5ba44bf4ef6a32f561b965ef6ee52431
+MD5sum: 265ded39efc7e00523979f5abf122d92
+Description: Linux kernel, version 7.3.10-soplos-x3d-v4
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 7.3.10-soplos-x3d-v4.
+
 Package: linux-image-7.3.10-zen1-soplos-zen-v1
 Source: linux-upstream
 Version: 1
@@ -1293,24 +1311,6 @@ MD5sum: 5db00c0a3107771bf7b485f34dec1e96
 Description: Linux kernel, version 7.3.9-soplos-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.3.9-soplos-v4.
-
-Package: linux-image-7.3.9-soplos-x3d-v4
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 111524
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-7.3.9-soplos-x3d-v4_1_amd64.deb
-Size: 97259684
-SHA256: 0ce3e16a117b6a0d1c395fe8a1c97699930ed343e71d939562ebfde77a2cb823
-SHA1: b32732ea4585b7a90b4ce0693f644e3e6e72c510
-MD5sum: ba82afce1c72be83e6f01eadf942306c
-Description: Linux kernel, version 7.3.9-soplos-x3d-v4
- This package contains the Linux kernel, modules and corresponding other
- files, version: 7.3.9-soplos-x3d-v4.
 
 Package: linux-image-7.3.9-zen1-soplos-zen-v4
 Source: linux-upstream
@@ -1858,19 +1858,19 @@ Description: Soplos X3D V3 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-x3d-v4
-Version: 7.3.9
+Version: 7.3.10
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-7.3.9-soplos-x3d-v4, linux-headers-7.3.9-soplos-x3d-v4
+Depends: linux-image-7.3.10-soplos-x3d-v4, linux-headers-7.3.10-soplos-x3d-v4
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-x3d-v4/linux-soplos-x3d-v4_7.3.9_amd64.deb
+Filename: pool/main/l/linux-soplos-x3d-v4/linux-soplos-x3d-v4_7.3.10_amd64.deb
 Size: 824
-SHA256: 0bc793bdae76a6ab9aa51711bd151098a233fd14662d7cd2bd667db4bc8c919e
-SHA1: bce633b1cd740ef1aa08684a766dbbe72d23c813
-MD5sum: 2e0d479f9b82ca3d3e36932e0738e6b2
+SHA256: da1c13e21a6e210b4dbfe7e2d747ad2f9fa1b9d927b0c1ffb52e8e51275a3d76
+SHA1: 409882e4b4bc7f0136f41ecd7a5f0b685ca8069d
+MD5sum: 9e1a5a1785609743d77c76c914204390
 Description: Soplos X3D V4 kernel
- Installs the 7.3.9-soplos-x3d-v4 kernel and its headers.
+ Installs the 7.3.10-soplos-x3d-v4 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
