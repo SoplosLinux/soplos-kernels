@@ -1,22 +1,3 @@
-Package: linux-headers-6.18.68-soplos-lts-bore-ntsync-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 57327
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.68-soplos-lts-bore-ntsync-v3_1_amd64.deb
-Size: 9784124
-SHA256: 19cbdbd485c0213565e28025671ae0549751d6151d0ff7c616725aba3bd401b9
-SHA1: 96834dbd38c82cec821855ee720e4d344e09d960
-MD5sum: 89160851c2bd4d8f1c9025c483574fe7
-Description: Linux kernel headers for 6.18.68-soplos-lts-bore-ntsync-v3 on amd64
- This package provides kernel header files for 6.18.68-soplos-lts-bore-ntsync-v3 on amd64
- .
- This is useful for people who need to build external modules
-
 Package: linux-headers-6.18.68-soplos-lts-bore-ntsync-v4
 Source: linux-upstream
 Version: 1
@@ -33,25 +14,6 @@ SHA1: 09e640afa520d785ade6e84140fac515695fbbbf
 MD5sum: 8d45381edcb3f4ade8d4369c8a7c0159
 Description: Linux kernel headers for 6.18.68-soplos-lts-bore-ntsync-v4 on amd64
  This package provides kernel header files for 6.18.68-soplos-lts-bore-ntsync-v4 on amd64
- .
- This is useful for people who need to build external modules
-
-Package: linux-headers-6.18.68-soplos-lts-rt-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 57244
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.68-soplos-lts-rt-v3_1_amd64.deb
-Size: 9765400
-SHA256: efee666c2a3074c565bf86441ae2d3a9319729b04729ef96d9000fcd9e813144
-SHA1: d2adccedaa88a5ca9d1fbae656595f2deb9718f8
-MD5sum: 2584a1b754d1cbc4e5e70548e486c8d9
-Description: Linux kernel headers for 6.18.68-soplos-lts-rt-v3 on amd64
- This package provides kernel header files for 6.18.68-soplos-lts-rt-v3 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -74,25 +36,6 @@ Description: Linux kernel headers for 6.18.68-soplos-lts-rt-v4 on amd64
  .
  This is useful for people who need to build external modules
 
-Package: linux-headers-6.18.68-soplos-lts-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 57253
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.68-soplos-lts-v3_1_amd64.deb
-Size: 9762580
-SHA256: a33bddd41507c03524ee6367caed3ab166e174f0fc8212e68db77a2ac9031f6e
-SHA1: 619f4ca3faaecbd7ce6eef7429c7757fb24e2a6b
-MD5sum: 044fd70779d78b5cdc20a9d2ae104a31
-Description: Linux kernel headers for 6.18.68-soplos-lts-v3 on amd64
- This package provides kernel header files for 6.18.68-soplos-lts-v3 on amd64
- .
- This is useful for people who need to build external modules
-
 Package: linux-headers-6.18.68-soplos-lts-v4
 Source: linux-upstream
 Version: 1
@@ -112,25 +55,6 @@ Description: Linux kernel headers for 6.18.68-soplos-lts-v4 on amd64
  .
  This is useful for people who need to build external modules
 
-Package: linux-headers-6.18.68-soplos-lts-x3d-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 57327
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.68-soplos-lts-x3d-v3_1_amd64.deb
-Size: 9768304
-SHA256: 48e6d3588f67448523538d8ef091eeed1e63cb0bc8eb1e8384ad52bde807e0ba
-SHA1: a6c71c8c64c96b5734ed734f495f2d5265687960
-MD5sum: 426b713a44f15d7dd1862c63a54b3a25
-Description: Linux kernel headers for 6.18.68-soplos-lts-x3d-v3 on amd64
- This package provides kernel header files for 6.18.68-soplos-lts-x3d-v3 on amd64
- .
- This is useful for people who need to build external modules
-
 Package: linux-headers-6.18.68-soplos-lts-x3d-v4
 Source: linux-upstream
 Version: 1
@@ -147,25 +71,6 @@ SHA1: ee05b58aa826bf4b7f3489de832373ee6a93fb0e
 MD5sum: 0369f07db296ae29ff14e08091f9f878
 Description: Linux kernel headers for 6.18.68-soplos-lts-x3d-v4 on amd64
  This package provides kernel header files for 6.18.68-soplos-lts-x3d-v4 on amd64
- .
- This is useful for people who need to build external modules
-
-Package: linux-headers-6.18.68-zen1-soplos-lts-zen-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 57515
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.68-zen1-soplos-lts-zen-v3_1_amd64.deb
-Size: 9779304
-SHA256: e4302ad75e078ca5ceea8ef390cf32804b2539f673cda1f29cb3442d911e6716
-SHA1: f1987d0ce2dd90b515dc7923d764c632e3321bcf
-MD5sum: 9c8d80668f10326847912e9823cc064f
-Description: Linux kernel headers for 6.18.68-zen1-soplos-lts-zen-v3 on amd64
- This package provides kernel header files for 6.18.68-zen1-soplos-lts-zen-v3 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -226,6 +131,25 @@ Description: Linux kernel headers for 6.18.70-soplos-lts-bore-ntsync-v2 on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.18.70-soplos-lts-bore-ntsync-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57329
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-bore-ntsync-v3_1_amd64.deb
+Size: 9784432
+SHA256: 32801261bc8f108d79341f6bc517a886a50e2db30bf259c3f65d7152f1dd92a4
+SHA1: f6e4d1df970b229362b1d13c5512d3d77f7e986a
+MD5sum: 7b50ca800dc375ceaaaaefa776393aef
+Description: Linux kernel headers for 6.18.70-soplos-lts-bore-ntsync-v3 on amd64
+ This package provides kernel header files for 6.18.70-soplos-lts-bore-ntsync-v3 on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-6.18.70-soplos-lts-rt-v1
 Source: linux-upstream
 Version: 1
@@ -261,6 +185,25 @@ SHA1: 6318d74c33afe368071f60aa858c259af3a1e13d
 MD5sum: 2a51510edbaaeda453e766dcd6963ad3
 Description: Linux kernel headers for 6.18.70-soplos-lts-rt-v2 on amd64
  This package provides kernel header files for 6.18.70-soplos-lts-rt-v2 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.18.70-soplos-lts-rt-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57246
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-rt-v3_1_amd64.deb
+Size: 9766872
+SHA256: d7d99bcba38c9023e3646af2c3c8ce6d59ef2e7b356ead78946cdb6b857a323c
+SHA1: 28d9e15b271ea385428c84b0316d678ccc3bdcfb
+MD5sum: 4d01009a41bd66163b79af87494b5620
+Description: Linux kernel headers for 6.18.70-soplos-lts-rt-v3 on amd64
+ This package provides kernel header files for 6.18.70-soplos-lts-rt-v3 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -302,6 +245,44 @@ Description: Linux kernel headers for 6.18.70-soplos-lts-v2 on amd64
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.18.70-soplos-lts-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57255
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-v3_1_amd64.deb
+Size: 9763764
+SHA256: dc0b260d0d829a7792c40044092bde43b73714957ec5afdab856f6a7c0b81816
+SHA1: 886f8cf09fdd0ce85c6351fa7d889a3e7d9c878e
+MD5sum: f95e9eafb8bf910fe498b11ae2fce2bb
+Description: Linux kernel headers for 6.18.70-soplos-lts-v3 on amd64
+ This package provides kernel header files for 6.18.70-soplos-lts-v3 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.18.70-soplos-lts-x3d-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57329
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-x3d-v3_1_amd64.deb
+Size: 9770340
+SHA256: 47a4ad4e9bff85552763aecbe3f0e173293cf7fc089d1834eb0b42112c45025a
+SHA1: 06eb3645b17137292b9f7af3f69976357546aab6
+MD5sum: 64eac7d98d531bd099f8f949d9cc72c7
+Description: Linux kernel headers for 6.18.70-soplos-lts-x3d-v3 on amd64
+ This package provides kernel header files for 6.18.70-soplos-lts-x3d-v3 on amd64
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-headers-6.18.70-zen1-soplos-lts-zen-v1
 Source: linux-upstream
 Version: 1
@@ -337,6 +318,25 @@ SHA1: d8f3dbed6667b94b7698bb6d6ae21e971b806d7d
 MD5sum: 78cb58f6c902487f2770c0f72e9287ef
 Description: Linux kernel headers for 6.18.70-zen1-soplos-lts-zen-v2 on amd64
  This package provides kernel header files for 6.18.70-zen1-soplos-lts-zen-v2 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.18.70-zen1-soplos-lts-zen-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57517
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-zen1-soplos-lts-zen-v3_1_amd64.deb
+Size: 9779900
+SHA256: ecc52fa800145b5ac27c861f84f3e21961227d3871df8d6d880f18db07e1a2a1
+SHA1: 113dbecac053c0f1e4b3e6593b87a81a06d80859
+MD5sum: 6b9ba24b4ca3289b76fffcdde1e4618e
+Description: Linux kernel headers for 6.18.70-zen1-soplos-lts-zen-v3 on amd64
+ This package provides kernel header files for 6.18.70-zen1-soplos-lts-zen-v3 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -682,24 +682,6 @@ Description: Linux kernel headers for 7.3.9-zen1-soplos-zen-v4 on amd64
  .
  This is useful for people who need to build external modules
 
-Package: linux-image-6.18.68-soplos-lts-bore-ntsync-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 106920
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.68-soplos-lts-bore-ntsync-v3_1_amd64.deb
-Size: 93687732
-SHA256: 968e160ff6c9bf8eb3f16ddff9296a970aa08f5a4a6ad45fa928a5d24976d0bc
-SHA1: 1406246210446dec9af18ad5efd2c673b6ac8f8f
-MD5sum: 61baa18b08202467110d37cd69d5fc12
-Description: Linux kernel, version 6.18.68-soplos-lts-bore-ntsync-v3
- This package contains the Linux kernel, modules and corresponding other
- files, version: 6.18.68-soplos-lts-bore-ntsync-v3.
-
 Package: linux-image-6.18.68-soplos-lts-bore-ntsync-v4
 Source: linux-upstream
 Version: 1
@@ -717,24 +699,6 @@ MD5sum: 1668f7b1bab0924912794b1fa7a45980
 Description: Linux kernel, version 6.18.68-soplos-lts-bore-ntsync-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.68-soplos-lts-bore-ntsync-v4.
-
-Package: linux-image-6.18.68-soplos-lts-rt-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 105159
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.68-soplos-lts-rt-v3_1_amd64.deb
-Size: 92048844
-SHA256: 9656f348cee7c375c4fa6db24f4e51a0316412b9dfc05f136e74db1b70668f91
-SHA1: 587b29942f6392d19548c642b78e559b125b6aa4
-MD5sum: 3718d0e942d05557b2ce20ae92b5484b
-Description: Linux kernel, version 6.18.68-soplos-lts-rt-v3
- This package contains the Linux kernel, modules and corresponding other
- files, version: 6.18.68-soplos-lts-rt-v3.
 
 Package: linux-image-6.18.68-soplos-lts-rt-v4
 Source: linux-upstream
@@ -754,24 +718,6 @@ Description: Linux kernel, version 6.18.68-soplos-lts-rt-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.68-soplos-lts-rt-v4.
 
-Package: linux-image-6.18.68-soplos-lts-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 105329
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.68-soplos-lts-v3_1_amd64.deb
-Size: 92147876
-SHA256: 35e11d584d9ae9bbc0599b1f18c2fe899d045f086e43d1930e49bab2442dc151
-SHA1: 97870ba3416e4cb5c4c6ddc54b6bdf0686c94205
-MD5sum: 777de94876ca9ed24719739033323449
-Description: Linux kernel, version 6.18.68-soplos-lts-v3
- This package contains the Linux kernel, modules and corresponding other
- files, version: 6.18.68-soplos-lts-v3.
-
 Package: linux-image-6.18.68-soplos-lts-v4
 Source: linux-upstream
 Version: 1
@@ -790,24 +736,6 @@ Description: Linux kernel, version 6.18.68-soplos-lts-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.68-soplos-lts-v4.
 
-Package: linux-image-6.18.68-soplos-lts-x3d-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 106872
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.68-soplos-lts-x3d-v3_1_amd64.deb
-Size: 93642768
-SHA256: 5d42523e03a4a6cb615ae0f56c32964ac0035cc0c6d42e4828b3352c60166145
-SHA1: a9437f970c3820d500a0135b7137d58ffeeb2fd1
-MD5sum: 9af6e2a4e156f30414763bcaa8e97d20
-Description: Linux kernel, version 6.18.68-soplos-lts-x3d-v3
- This package contains the Linux kernel, modules and corresponding other
- files, version: 6.18.68-soplos-lts-x3d-v3.
-
 Package: linux-image-6.18.68-soplos-lts-x3d-v4
 Source: linux-upstream
 Version: 1
@@ -825,24 +753,6 @@ MD5sum: 15cb8946fc1fb67028a329b2beef4897
 Description: Linux kernel, version 6.18.68-soplos-lts-x3d-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.68-soplos-lts-x3d-v4.
-
-Package: linux-image-6.18.68-zen1-soplos-lts-zen-v3
-Source: linux-upstream
-Version: 1
-Architecture: amd64
-Maintainer: jr <jr@jr-tyson>
-Installed-Size: 105006
-Homepage: https://www.kernel.org/
-Priority: optional
-Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.68-zen1-soplos-lts-zen-v3_1_amd64.deb
-Size: 91902172
-SHA256: cd9e3dc70514466d6b186282716c3bd8b92f3374f82839506895f7110757b4a4
-SHA1: 3705ace96251b6793a61b8cb84b93306a945bc3d
-MD5sum: bac26e2dd9e54e854d56fafdf3e22997
-Description: Linux kernel, version 6.18.68-zen1-soplos-lts-zen-v3
- This package contains the Linux kernel, modules and corresponding other
- files, version: 6.18.68-zen1-soplos-lts-zen-v3.
 
 Package: linux-image-6.18.68-zen1-soplos-lts-zen-v4
 Source: linux-upstream
@@ -898,6 +808,24 @@ Description: Linux kernel, version 6.18.70-soplos-lts-bore-ntsync-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-bore-ntsync-v2.
 
+Package: linux-image-6.18.70-soplos-lts-bore-ntsync-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 106874
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-bore-ntsync-v3_1_amd64.deb
+Size: 93652624
+SHA256: 18d2f4427a8bde0d857d2812f3c4ebd8b867cecf2961b64e8ee9df9aad1e0623
+SHA1: e1577a4d26f2fa0f608c00bfc04ca720503eaa51
+MD5sum: 689eea6687d31c7468d22b242080037c
+Description: Linux kernel, version 6.18.70-soplos-lts-bore-ntsync-v3
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-soplos-lts-bore-ntsync-v3.
+
 Package: linux-image-6.18.70-soplos-lts-rt-v1
 Source: linux-upstream
 Version: 1
@@ -933,6 +861,24 @@ MD5sum: 91d242e1989ae88ce8e224b376e64507
 Description: Linux kernel, version 6.18.70-soplos-lts-rt-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-rt-v2.
+
+Package: linux-image-6.18.70-soplos-lts-rt-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 105186
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-rt-v3_1_amd64.deb
+Size: 92061800
+SHA256: 3784491cab1f20a502a9bdc7cf98c0a29cc80e17d0e7a44b016585e0d9797a94
+SHA1: e1725a8026dff980578beea044f0b8601559a04c
+MD5sum: 74dd5714ea7350f096b5c55caa7d08b4
+Description: Linux kernel, version 6.18.70-soplos-lts-rt-v3
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-soplos-lts-rt-v3.
 
 Package: linux-image-6.18.70-soplos-lts-v1
 Source: linux-upstream
@@ -970,6 +916,42 @@ Description: Linux kernel, version 6.18.70-soplos-lts-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-v2.
 
+Package: linux-image-6.18.70-soplos-lts-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 105350
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-v3_1_amd64.deb
+Size: 92143144
+SHA256: e84b8c9e3001b3023d8074eeee5281f8d95122f9f8c94fc3ee18cc104f23f8b2
+SHA1: f1eb17610937287b9b02283fbed273160eb49311
+MD5sum: 870fc557e2e39515f973f3eff5871c85
+Description: Linux kernel, version 6.18.70-soplos-lts-v3
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-soplos-lts-v3.
+
+Package: linux-image-6.18.70-soplos-lts-x3d-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 106863
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-x3d-v3_1_amd64.deb
+Size: 93637432
+SHA256: 196010b3553df4648fe45a9f6c21befcea2bdfd596e8a81b5383a486bad1c18d
+SHA1: cee2cb0583a7b8e3c4989460bda5bf23ac9ecdea
+MD5sum: 9b0f4c71d3765860186cfdedd9096d79
+Description: Linux kernel, version 6.18.70-soplos-lts-x3d-v3
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-soplos-lts-x3d-v3.
+
 Package: linux-image-6.18.70-zen1-soplos-lts-zen-v1
 Source: linux-upstream
 Version: 1
@@ -1005,6 +987,24 @@ MD5sum: 2379d64177a750228e19d77dbb02f93c
 Description: Linux kernel, version 6.18.70-zen1-soplos-lts-zen-v2
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-zen1-soplos-lts-zen-v2.
+
+Package: linux-image-6.18.70-zen1-soplos-lts-zen-v3
+Source: linux-upstream
+Version: 1
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 104977
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-zen1-soplos-lts-zen-v3_1_amd64.deb
+Size: 91879708
+SHA256: bdd9fd57f929ec03e089b663bff2a0801c37c4310060c94019495c0f11794c90
+SHA1: fb6c0ea5e634e1204d69de558989902d01b91520
+MD5sum: 5a58194eae57b43882e8b2aaa1f6224b
+Description: Linux kernel, version 6.18.70-zen1-soplos-lts-zen-v3
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-zen1-soplos-lts-zen-v3.
 
 Package: linux-image-7.3.9-soplos-bore-ntsync-v1
 Source: linux-upstream
@@ -1433,19 +1433,19 @@ Description: Soplos Lts Bore Ntsync V2 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-bore-ntsync-v3
-Version: 6.18.68
+Version: 6.18.70
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-6.18.68-soplos-lts-bore-ntsync-v3, linux-headers-6.18.68-soplos-lts-bore-ntsync-v3
+Depends: linux-image-6.18.70-soplos-lts-bore-ntsync-v3, linux-headers-6.18.70-soplos-lts-bore-ntsync-v3
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-bore-ntsync-v3/linux-soplos-lts-bore-ntsync-v3_6.18.68_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-bore-ntsync-v3/linux-soplos-lts-bore-ntsync-v3_6.18.70_amd64.deb
 Size: 840
-SHA256: 2710cbbca1d7598b3ae9cc5b2e00c34127dd6b9e67bb8442e9629f7d3def8f32
-SHA1: 4896cb3249a7685d9187eb34d6a264a054f0bc25
-MD5sum: 83037c021cbcb116e2d1d0c2650e2e8a
+SHA256: 6d545151ff2b3469a4d98c43d458902a0c56115aeb6e641ead9420833f4adb41
+SHA1: 7871419439dc7a25bcb536aba72b4c0f2df3abb7
+MD5sum: c35b4a6671e054a1f28ff6b851f36f9a
 Description: Soplos Lts Bore Ntsync V3 kernel
- Installs the 6.18.68-soplos-lts-bore-ntsync-v3 kernel and its headers.
+ Installs the 6.18.70-soplos-lts-bore-ntsync-v3 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
@@ -1501,19 +1501,19 @@ Description: Soplos Lts Rt V2 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-rt-v3
-Version: 6.18.68
+Version: 6.18.70
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-6.18.68-soplos-lts-rt-v3, linux-headers-6.18.68-soplos-lts-rt-v3
+Depends: linux-image-6.18.70-soplos-lts-rt-v3, linux-headers-6.18.70-soplos-lts-rt-v3
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-rt-v3/linux-soplos-lts-rt-v3_6.18.68_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-rt-v3/linux-soplos-lts-rt-v3_6.18.70_amd64.deb
 Size: 828
-SHA256: b19c9cf6acddc82414d4a915946300e030af2b30b2e69711c5348f5ff22512af
-SHA1: 8a786d2269ca16bb8d451e0b2991c588501c5a42
-MD5sum: 98d1bbc73cbdc6d6287751f6b10a952e
+SHA256: 8b663bf07b694db6d77df2869dd79d3ce83a1cd43569d52222b5052ef231ad2c
+SHA1: 6cd2b9827456d88ca0baa76ee3ce82d83332b6d3
+MD5sum: 2619f805985f77b590f87f8b68cb1301
 Description: Soplos Lts Rt V3 kernel
- Installs the 6.18.68-soplos-lts-rt-v3 kernel and its headers.
+ Installs the 6.18.70-soplos-lts-rt-v3 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
@@ -1569,19 +1569,19 @@ Description: Soplos LTS V2 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-v3
-Version: 6.18.68
+Version: 6.18.70
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-6.18.68-soplos-lts-v3, linux-headers-6.18.68-soplos-lts-v3
+Depends: linux-image-6.18.70-soplos-lts-v3, linux-headers-6.18.70-soplos-lts-v3
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-v3/linux-soplos-lts-v3_6.18.68_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-v3/linux-soplos-lts-v3_6.18.70_amd64.deb
 Size: 824
-SHA256: d6726283c1ac3199882118b73688ae3635bea749175ce1dff4f0b0e4d5604252
-SHA1: dea31adc0c0498d5471d9b5821b6b9cbb053f189
-MD5sum: 2f03fc0b232bbc5cb6190f0a54e8899e
+SHA256: 3789478d6be736f7603109c0773594b305e50b5a140d74ec66acbb99f90320ba
+SHA1: a27049d465e3f4c3f947cf8feb1cf1e2ead1448c
+MD5sum: 7913798b22d34543186cc10b44142942
 Description: Soplos LTS V3 kernel
- Installs the 6.18.68-soplos-lts-v3 kernel and its headers.
+ Installs the 6.18.70-soplos-lts-v3 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
@@ -1603,19 +1603,19 @@ Description: Soplos LTS V4 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-x3d-v3
-Version: 6.18.68
+Version: 6.18.70
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-6.18.68-soplos-lts-x3d-v3, linux-headers-6.18.68-soplos-lts-x3d-v3
+Depends: linux-image-6.18.70-soplos-lts-x3d-v3, linux-headers-6.18.70-soplos-lts-x3d-v3
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-x3d-v3/linux-soplos-lts-x3d-v3_6.18.68_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-x3d-v3/linux-soplos-lts-x3d-v3_6.18.70_amd64.deb
 Size: 832
-SHA256: 41c930c2edb1c8427f23671429fae66901779530ca27c11704e83a4c45a22d00
-SHA1: c1d0b6e86d2713aa447cda3d00ac13be178e992f
-MD5sum: fb39f69e594abb205d3f600daccf34ca
+SHA256: 5fda0b2ada9a0a3694990d359f0b01d2599721d120377f99ac0f92b183ab6efd
+SHA1: fda6549873ffe49e59f1ec257372c7dfd7d92367
+MD5sum: 181aafe9a9452af8ecde81dd52a59e6c
 Description: Soplos Lts X3d V3 kernel
- Installs the 6.18.68-soplos-lts-x3d-v3 kernel and its headers.
+ Installs the 6.18.70-soplos-lts-x3d-v3 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
@@ -1671,19 +1671,19 @@ Description: Soplos Lts Zen V2 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-zen-v3
-Version: 6.18.68
+Version: 6.18.70
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
-Depends: linux-image-6.18.68-zen1-soplos-lts-zen-v3, linux-headers-6.18.68-zen1-soplos-lts-zen-v3
+Depends: linux-image-6.18.70-zen1-soplos-lts-zen-v3, linux-headers-6.18.70-zen1-soplos-lts-zen-v3
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-zen-v3/linux-soplos-lts-zen-v3_6.18.68_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-zen-v3/linux-soplos-lts-zen-v3_6.18.70_amd64.deb
 Size: 832
-SHA256: 137e485cf57e0350827b41413e184ee38a7e590b03ac6695b0442c901e5b3cae
-SHA1: 683d61b1aad98918c4775fc34e25e011bc017a29
-MD5sum: b55bbc0a0e36548b3966cee2cb131e56
+SHA256: 99c9703fd6802e7794c26f8f8eb76a561ddb5ac4eff5ead15a2f25046fb3f1f7
+SHA1: 2f520784c02804a50ce846baeb0739035c980927
+MD5sum: a46f9a3a5e3f3b59e5e9e384a883fa4d
 Description: Soplos Lts Zen V3 kernel
- Installs the 6.18.68-zen1-soplos-lts-zen-v3 kernel and its headers.
+ Installs the 6.18.70-zen1-soplos-lts-zen-v3 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
