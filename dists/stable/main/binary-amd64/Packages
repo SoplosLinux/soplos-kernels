@@ -1,17 +1,17 @@
 Package: linux-headers-6.18.70-soplos-lts-bore-ntsync-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 57316
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57318
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-bore-ntsync-v1_1_amd64.deb
-Size: 9783944
-SHA256: 4defacd4f5f548122a14c7f567189bed560a227200372a767936932808e2c1d0
-SHA1: e33a57b2f2c9798c7d1dbc37579100e27076c632
-MD5sum: b360a2e09adae4e402675866c53a9f7e
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-bore-ntsync-v1_2_amd64.deb
+Size: 9784112
+SHA256: 316e32e9562b15c47522a4158944c62948bb37965386284ad55ec0a2ed831e4b
+SHA1: 07565fbe20931e2405caf2bf12014a349a5aa5f3
+MD5sum: 4c658d598dc3038325462bd495cb8ea8
 Description: Linux kernel headers for 6.18.70-soplos-lts-bore-ntsync-v1 on amd64
  This package provides kernel header files for 6.18.70-soplos-lts-bore-ntsync-v1 on amd64
  .
@@ -76,18 +76,18 @@ Description: Linux kernel headers for 6.18.70-soplos-lts-bore-ntsync-v4 on amd64
 
 Package: linux-headers-6.18.70-soplos-lts-rt-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 57233
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57234
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-rt-v1_1_amd64.deb
-Size: 9767100
-SHA256: e0a030c35574d28d9d44f6803b931ba40b7506d28065791f999f3c684f471177
-SHA1: 756ae25304d03666c91846abf91f83d4f6b81d35
-MD5sum: 74cda0072dedf5118f5518de48f4db59
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-rt-v1_2_amd64.deb
+Size: 9766732
+SHA256: 1a29b6a1ada20949a90ad72d6c7bff0ea085a37e90b95c7a1c2ef2e1151ebad7
+SHA1: 0cc7391a945086782d546162d12fc80387db5549
+MD5sum: 3e16c732fb08dd0fe7cc363388416a0c
 Description: Linux kernel headers for 6.18.70-soplos-lts-rt-v1 on amd64
  This package provides kernel header files for 6.18.70-soplos-lts-rt-v1 on amd64
  .
@@ -152,18 +152,18 @@ Description: Linux kernel headers for 6.18.70-soplos-lts-rt-v4 on amd64
 
 Package: linux-headers-6.18.70-soplos-lts-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 57242
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57243
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-v1_1_amd64.deb
-Size: 9763856
-SHA256: b74af0eaaca3f5a2e2cc9a162486de79951732093c126e75cad9c7b287b75ae5
-SHA1: 9067b557ec443f4a806bf75d4d5d83deec944c6d
-MD5sum: 497b0773b84650b33c5c338699303b64
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-soplos-lts-v1_2_amd64.deb
+Size: 9764128
+SHA256: 95db5103ba7b8afac2fb58b0f18b79ead097a73a247b46f6e9e8cee2ae1fd68c
+SHA1: 2e5d998265a13d65277b815220835e3f5e0c390c
+MD5sum: 9f21f2735b4e2f3a459e58a46a64dd90
 Description: Linux kernel headers for 6.18.70-soplos-lts-v1 on amd64
  This package provides kernel header files for 6.18.70-soplos-lts-v1 on amd64
  .
@@ -261,6 +261,25 @@ SHA1: bff90335a9b592b61ac0cdfc67b29b5568d8c8a4
 MD5sum: 184a72634b7d3782cc215ca56b036e5e
 Description: Linux kernel headers for 6.18.70-soplos-lts-x3d-v4 on amd64
  This package provides kernel header files for 6.18.70-soplos-lts-x3d-v4 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.18.70-zen1-soplos-lts-zen-v1
+Source: linux-upstream
+Version: 2
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 57506
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.70-zen1-soplos-lts-zen-v1_2_amd64.deb
+Size: 9779464
+SHA256: 932a32b753d5a03fbb3dee9ca56bfc11c380e44d48d6d7fb3dbbf40ba782dc6a
+SHA1: d6edc3d1417df728ebfd3f0f2d9cadfd19eb0230
+MD5sum: a653be23d457069215d1f4e84247abb5
+Description: Linux kernel headers for 6.18.70-zen1-soplos-lts-zen-v1 on amd64
+ This package provides kernel header files for 6.18.70-zen1-soplos-lts-zen-v1 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -532,18 +551,18 @@ Description: Linux kernel headers for 7.4.0-soplos-x3d-v4 on amd64
 
 Package: linux-image-6.18.70-soplos-lts-bore-ntsync-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 106890
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 106893
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-bore-ntsync-v1_1_amd64.deb
-Size: 93684324
-SHA256: b449f7bb412d5450c483411de42b62797d027415a40326df941dee84daf4a0e5
-SHA1: d67c91e667d4303f58c0b178756916b73225c6f5
-MD5sum: 284d9ca413036e4d6275e07ab18f8e65
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-bore-ntsync-v1_2_amd64.deb
+Size: 93675312
+SHA256: e599f43766aa33942a5655061f8f4df3461430a0d765fb8779beb75088e758d6
+SHA1: 6db41684136a69a05a411f0e55812b572e9497e8
+MD5sum: 7c53c973ec7a68f9259776c7540bb07c
 Description: Linux kernel, version 6.18.70-soplos-lts-bore-ntsync-v1
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-bore-ntsync-v1.
@@ -604,18 +623,18 @@ Description: Linux kernel, version 6.18.70-soplos-lts-bore-ntsync-v4
 
 Package: linux-image-6.18.70-soplos-lts-rt-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 105164
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 105170
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-rt-v1_1_amd64.deb
-Size: 92028964
-SHA256: a6635f55d5965eb762a37004bac04b7d5ffb27d07fda2d4754f0d32b941d1011
-SHA1: 984d15ee73a9792671c09e87dc2e6eab22ef611a
-MD5sum: c06a3aaf026b2d13724307abf86d9f4f
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-rt-v1_2_amd64.deb
+Size: 92046928
+SHA256: 4c8558a4036b8045d5d79695d10663bfe75cf5d94a798209dc464bc18886497f
+SHA1: 22db4b246d43156ed9e1d2a37596d3acfb9a7d7c
+MD5sum: af9e1fb2288fb856f9665d0bf2fd4b18
 Description: Linux kernel, version 6.18.70-soplos-lts-rt-v1
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-rt-v1.
@@ -676,18 +695,18 @@ Description: Linux kernel, version 6.18.70-soplos-lts-rt-v4
 
 Package: linux-image-6.18.70-soplos-lts-v1
 Source: linux-upstream
-Version: 1
+Version: 2
 Architecture: amd64
-Maintainer: let <let@let-pc>
-Installed-Size: 105299
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 105311
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-v1_1_amd64.deb
-Size: 92114892
-SHA256: 133f18445e26819f6430c8d2f1769acb07e590bebdfe9e788b50577e93a9302f
-SHA1: accd834ca868564ea5e3e77d8cec4c153b0fa80a
-MD5sum: cd6477091f66671a81b4f9f2a9cca35e
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-soplos-lts-v1_2_amd64.deb
+Size: 92111340
+SHA256: ff56fe368cb06ad6cd9474e15e041708c7291a15d5ea5da3918cd7b80868f38e
+SHA1: 6aa8e11d2a507507c6fe18e74c1ca4f542c10111
+MD5sum: 6d95a0822dfe4aebdbfaf7ddf9f85a3d
 Description: Linux kernel, version 6.18.70-soplos-lts-v1
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-v1.
@@ -781,6 +800,24 @@ MD5sum: 744a7c9fbe299c482f4e043f23c0f320
 Description: Linux kernel, version 6.18.70-soplos-lts-x3d-v4
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.18.70-soplos-lts-x3d-v4.
+
+Package: linux-image-6.18.70-zen1-soplos-lts-zen-v1
+Source: linux-upstream
+Version: 2
+Architecture: amd64
+Maintainer: teto <teto@teto-tyson>
+Installed-Size: 105070
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.70-zen1-soplos-lts-zen-v1_2_amd64.deb
+Size: 91972004
+SHA256: 7c9d271eaa2179e7e22d5a2204e9f483d35d83c7cba68e61df98db97ee537272
+SHA1: 018b027332c09ef9b03a4ee127a2d39581e40b3a
+MD5sum: 0a9a5d8bf04fe7198e01d1696d1a9733
+Description: Linux kernel, version 6.18.70-zen1-soplos-lts-zen-v1
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.70-zen1-soplos-lts-zen-v1.
 
 Package: linux-image-7.4.0-soplos-bore-ntsync-v1
 Source: linux-upstream
@@ -1103,17 +1140,17 @@ Description: Soplos Bore Ntsync V4 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-bore-ntsync-v1
-Version: 6.18.70
+Version: 6.18.70-2
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
 Depends: linux-image-6.18.70-soplos-lts-bore-ntsync-v1, linux-headers-6.18.70-soplos-lts-bore-ntsync-v1
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-bore-ntsync-v1/linux-soplos-lts-bore-ntsync-v1_6.18.70_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-bore-ntsync-v1/linux-soplos-lts-bore-ntsync-v1_6.18.70-2_amd64.deb
 Size: 840
-SHA256: e1f5c6045ad710e6e87ed92c8f0ace684043b32bd5a9a3b03a2c9740f71a236f
-SHA1: 42d3e247c511b71eeb74db588571940bfe80577e
-MD5sum: cc5519927048d4aadd6e3608ec1d92ca
+SHA256: 4ba8b62f47fa45d5e27c1faa00c8b2a74ef64d8c7d0d2eb4a6252fabd77fde86
+SHA1: 142959850e03fb324babbb1904a8e5d5a259bd68
+MD5sum: 8f94349069c9f0ea87ee3e68a2f66b27
 Description: Soplos Lts Bore Ntsync V1 kernel
  Installs the 6.18.70-soplos-lts-bore-ntsync-v1 kernel and its headers.
  When a new version is released, upgrading this package will
@@ -1171,17 +1208,17 @@ Description: Soplos Lts Bore Ntsync V4 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-rt-v1
-Version: 6.18.70
+Version: 6.18.70-2
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
 Depends: linux-image-6.18.70-soplos-lts-rt-v1, linux-headers-6.18.70-soplos-lts-rt-v1
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-rt-v1/linux-soplos-lts-rt-v1_6.18.70_amd64.deb
+Filename: pool/main/l/linux-soplos-lts-rt-v1/linux-soplos-lts-rt-v1_6.18.70-2_amd64.deb
 Size: 828
-SHA256: 3a90843dd802fa1171d208ee4ac680f9d87ef757b08f79655fb50ee1e63c8f9a
-SHA1: 9999791df43eaee491d5c5bac5f213b757aa8e25
-MD5sum: 232c06241cd76c0af552d2b61e8d16ee
+SHA256: c3a18e13c08f0311ee8228f31396334cc97578511a3d4c206b03fc546a5bb2c1
+SHA1: 19757005308eccfff94c435567cf129b59ae096f
+MD5sum: 9acbc11fc03ada2c76a06df08a8e8e28
 Description: Soplos Lts Rt V1 kernel
  Installs the 6.18.70-soplos-lts-rt-v1 kernel and its headers.
  When a new version is released, upgrading this package will
@@ -1239,17 +1276,17 @@ Description: Soplos Lts Rt V4 kernel
  automatically pull in the new kernel.
 
 Package: linux-soplos-lts-v1
-Version: 6.18.70
+Version: 6.18.70-2
 Architecture: amd64
 Maintainer: Soplos Linux Team <info@soplos.org>
 Depends: linux-image-6.18.70-soplos-lts-v1, linux-headers-6.18.70-soplos-lts-v1
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-soplos-lts-v1/linux-soplos-lts-v1_6.18.70_amd64.deb
-Size: 824
-SHA256: 08570cf5aec9eb7d3b0d81a441194f86c3bd5a8e02acb41604aa0c51273c39c6
-SHA1: 744c936cc1947e3983955274f8228852ff9bc541
-MD5sum: 88885eca6e662d05a8a78bd93a5971b4
+Filename: pool/main/l/linux-soplos-lts-v1/linux-soplos-lts-v1_6.18.70-2_amd64.deb
+Size: 828
+SHA256: 1744c479942ad0c4a083051fde9ed095cd56b20b39e2898a9145cbb36359eb0b
+SHA1: 96c77b3027be70b48fd7ba2b35fcfc6c4483a5c2
+MD5sum: 195be22a982dca7a9e01e9d512cce1d0
 Description: Soplos LTS V1 kernel
  Installs the 6.18.70-soplos-lts-v1 kernel and its headers.
  When a new version is released, upgrading this package will
@@ -1337,6 +1374,23 @@ SHA1: b4e3116781af06c60c2c338aaeaefc45a6ca1662
 MD5sum: 4510213c9d8d59078a3235908a780880
 Description: Soplos Lts X3d V4 kernel
  Installs the 6.18.70-soplos-lts-x3d-v4 kernel and its headers.
+ When a new version is released, upgrading this package will
+ automatically pull in the new kernel.
+
+Package: linux-soplos-lts-zen-v1
+Version: 6.18.70-2
+Architecture: amd64
+Maintainer: Soplos Linux Team <info@soplos.org>
+Depends: linux-image-6.18.70-zen1-soplos-lts-zen-v1, linux-headers-6.18.70-zen1-soplos-lts-zen-v1
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-soplos-lts-zen-v1/linux-soplos-lts-zen-v1_6.18.70-2_amd64.deb
+Size: 836
+SHA256: e8dbe28e1cd3feb4e578d53e0decb08e37c72a2cff8f37160ad118328827dc6b
+SHA1: efca7736c09985927fa97cd8fa395e3006e9878b
+MD5sum: 653aa938a9c33061a89a0e5528a717d4
+Description: Soplos Lts Zen V1 kernel
+ Installs the 6.18.70-zen1-soplos-lts-zen-v1 kernel and its headers.
  When a new version is released, upgrading this package will
  automatically pull in the new kernel.
 
