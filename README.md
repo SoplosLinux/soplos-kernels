@@ -1,6 +1,6 @@
 # Soplos Kernels
 
-[![License: GPL-3.0+](https://img.shields.io/badge/License-GPL--3.0%2B-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: GPL-2.0](https://img.shields.io/badge/License-GPL--2.0-blue.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
 
 Pre-compiled Linux kernels for Soplos Linux, optimized for different use cases. Currently featuring the **Linux 7.3.5** series and **Linux 6.18.64 LTS**.
 
@@ -97,4 +97,4 @@ Contact: info@soploslinux.com
 
 ## License
 
-Licensed under [GPL-3.0+](https://www.gnu.org/licenses/gpl-3.0.html).
+Kernel packages are licensed under [GPL-2.0-only](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), as the Linux kernel. Helper scripts in this repository are licensed under [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html).
